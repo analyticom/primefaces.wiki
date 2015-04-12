@@ -1,5 +1,8 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
+## 5.1 to 5.2
+Fully backward compatible.
+
 ## 5.0 to 5.1
 * Support for literal texts in filterBy-sortBy expressions were deprecated in 5.0 and it is removed in 5.1. These attributes only work with value expression as in the past.
 * Deprecated chart components are removed.
