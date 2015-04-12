@@ -66,4 +66,4 @@ effectDuration of selectOneMenu renamed to effectSpeed.
 * Selectable tree nodes get pointer cursor
 
 ## 2.x to 3.0
-See the dedicated page for migration from 2 to 3.
+See the [dedicated page](https://github.com/primefaces/primefaces/wiki/Migration-from-2.x-to-3) for migration from 2 to 3.
