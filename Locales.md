@@ -1,4 +1,4 @@
-Components like calendar, schedule and features such as client side validation uses a shared PrimeFaces Locales property to display localized values. Add the locales you need in a javascript file and referenced it in your page. 
+Components like calendar, schedule and features such as client side validation use PrimeFaces Locales Javascript API to display localized values. Add the locales you support in a javascript file and reference it in your page. 
 
 PrimeFaces only provides English translations by default, if you'd like to share translations, please contribute to this wiki.
 
