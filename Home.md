@@ -1,6 +1,6 @@
 PrimeFaces WIKI
 
-* Migration Guide
+* [Migration Guide](https://github.com/primefaces/primefaces/wiki/Migration-Guide)
 * Building From Source
 * Locales
 
