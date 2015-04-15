@@ -13,7 +13,7 @@ Default clone points to master branch 1.3.3-SNAPSHOT, current project build requ
 
 `git fetch --tags`
 
-`git checkout tags/1_3_2`
+`git checkout 1_3_2`
 
 `mvn clean install`
 
@@ -39,11 +39,11 @@ If you would like to build release versions of Primefaces from sources, you can 
 
 `git fetch --tags`
 
-`git checkout tags/5_2`
+`git checkout 5_2`
 
 `mvn clean install`
 
-Use tags/5_1 for 5.1 release, and so on.
+Use `5_2` for 5.2 release, and so on.
 
 ### Component Development
 PrimeFaces JSF plugin generates the necessary artifacts including component sources, faces-config.xml, and facelets taglib. Component developers only need to implement the Renderer classes of the components. Component metadata files are defined under src/main/resources-maven-jsf folder.
