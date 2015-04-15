@@ -1,6 +1,6 @@
 PrimeFaces uses maven as the build tool. There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
 
-### Build and Install maven-jsf-plugin 
+## Build and Install maven-jsf-plugin 
 If you already have maven-jsf-plugin in your local maven repository you can skip this step.
 
 `git clone https://github.com/primefaces/maven-jsf-plugin.git`
@@ -17,13 +17,33 @@ Default clone points to master branch 1.3.3-SNAPSHOT, current project build requ
 
 `mvn clean install`
 
-### Building Primefaces 
-Next thing to do is to build PrimeFaces itself, clone the code with git, cd to the primefaces folder and run maven build.
+## Building Primefaces 
+
+### Building Primefaces Snapshots
+
+Next thing to do is to build PrimeFaces itself, clone the code with git, cd to the primefaces folder and run maven build. Github master branch similar trunk branch in SVN. Building from master will result into SNAPSHOT version of current development. 
+
 `git clone https://github.com/primefaces/primefaces.git`
 
 `cd primefaces`
 
 `mvn clean install`
 
-**Component Development**
+### Building Primefaces Release versions
+
+If you would like to build release versions of Primefaces from sources, you can use release tags. Follow the steps below to check out 5.2 release.
+
+`git clone https://github.com/primefaces/primefaces.git`
+
+`cd primefaces`
+
+`git fetch --tags`
+
+`git checkout tags/5_2`
+
+`mvn clean install`
+
+Use tags/5_1 for 5.1 release, and so on.
+
+### Component Development
 PrimeFaces JSF plugin generates the necessary artifacts including component sources, faces-config.xml, and facelets taglib. Component developers only need to implement the Renderer classes of the components. Component metadata files are defined under src/main/resources-maven-jsf folder.
