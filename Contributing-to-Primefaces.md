@@ -151,9 +151,9 @@ may cover more than one software project managed by Primefaces.
 
 ####2.1. Copyright License
 
-  * (a) You retain ownership of the copyright in your Contribution and have the same rights to use or
+    (a) You retain ownership of the copyright in your Contribution and have the same rights to use or
         license the Contribution which you would have had without entering into the agreement.
-  * (b) To the maximum extent permitted by the relevant law, you grant to Primefaces a perpetual, worldwide,
+    (b) To the maximum extent permitted by the relevant law, you grant to Primefaces a perpetual, worldwide,
         non-exclusive, transferable, royalty-free, irrevocable license under the copyright covering the
         Contribution, with the right to sublicense such rights through multiple tiers of sublicensees, to
         reproduce, modify, display, perform and distribute the Contribution as part of the Material; provided
@@ -200,10 +200,10 @@ Any rights not expressly assigned or licensed under this section are expressly r
 
 You confirm that:
 
-  * (a) You have the legal authority to enter into this Agreement.
-  * (b) You own the Copyright and patent claims covering the Contribution which are required to grant
+    (a) You have the legal authority to enter into this Agreement.
+    (b) You own the Copyright and patent claims covering the Contribution which are required to grant
         the rights under Section 2.
-  * (c) The grant of rights under Section 2 does not violate any grant of rights which you have made to
+    (c) The grant of rights under Section 2 does not violate any grant of rights which you have made to
         third parties, including your employer. If you are an employee, you have had your employer approve
         this Agreement. If you are less than eighteen years old, please have your parents or guardian 
         sign the Agreement.
@@ -231,21 +231,21 @@ UPON WHICH THE CLAIM IS BASED.
 
 ###6. Miscellaneous
 
-  * 6.1 This Agreement will be governed by and construed in accordance with the laws of Spain excluding its
+    6.1 This Agreement will be governed by and construed in accordance with the laws of Spain excluding its
         conflicts of law provisions. Under certain circumstances, the governing law in this section might be
         superseded by the United Nations Convention on Contracts for the International Sale of Goods ("UN
         Convention") and the parties intend to avoid the application of the UN Convention to this Agreement
         and, thus, exclude the application of the UN Convention in its entirety to this Agreement.
-  * 6.2 This Agreement sets out the entire agreement between you and Primefaces for your Contributions to Primefaces
-        and overrides all other agreements or understandings.
-  * 6.3 If You or Primefaces assign the rights or obligations received through this Agreement to a third party, as a
-        condition of the assignment, that third party must agree in writing to abide by all the rights and
+    6.2 This Agreement sets out the entire agreement between you and Primefaces for your Contributions to
+        Primefaces and overrides all other agreements or understandings.
+    6.3 If You or Primefaces assign the rights or obligations received through this Agreement to a third party, 
+        as a condition of the assignment, that third party must agree in writing to abide by all the rights and
         obligations in the Agreement.
-  * 6.4 The failure of either party to require performance by the other party of any provision of this
+    6.4 The failure of either party to require performance by the other party of any provision of this
         Agreement in one situation shall not affect the right of a party to require such performance at any time
         in the future. A waiver of performance under a provision in one situation shall not be considered a
         waiver of the performance of the provision in the future or a waiver of the provision in its entirety.
-  * 6.5 If any provision of this Agreement is found void and unenforceable, such provision will be
+    6.5 If any provision of this Agreement is found void and unenforceable, such provision will be
         replaced to the extent possible with a provision that comes closest to the meaning of the original
         provision and which is enforceable. The terms and conditions set forth in this Agreement shall apply
         notwithstanding any failure of essential purpose of this Agreement or any limited remedy to the
