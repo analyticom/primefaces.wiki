@@ -28,7 +28,7 @@ or package names.
 What is the first step to be taken?
 -----------------------------------
 
-First of all, **Discuss with the [project members](http://http://forum.PrimeFaces.org/)** (a new thread should do) about 
+First of all, **Discuss with the [project members](http://forum.primefaces.org/)** (a new thread should do) about 
 your ideas: new features, fixes, documentation... whatever you would like to contribute to the project. Let we 
 discuss the possibilities with you so that we make sure your contribution goes in the right direction and aligns 
 with the project's standards, intentions and roadmap. 
