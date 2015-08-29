@@ -47,8 +47,7 @@ Use `5_2` for 5.2 release, and so on.
 
 ### How to minimize resources?
 
-`mvn clean install` will not minimize resources(js/css).
-Anyone please complete this section?
+`mvn clean install -Prelease` will minimize resources, creates a javadoc jar and a sources jar.
 
 ### Component Development
 PrimeFaces JSF plugin generates the necessary artifacts including component sources, faces-config.xml, and facelets taglib. Component developers only need to implement the Renderer classes of the components. Component metadata files are defined under src/main/resources-maven-jsf folder.
