@@ -381,6 +381,36 @@ PrimeFaces.locales ['it'] = {
  };
 ```
 
+### Latvian
+```js
+PrimeFaces.locales['lv'] = {
+    closeText: 'Aizvērt',
+    prevText: 'Iepriekšējais',
+    nextText: 'Nākošais',
+    monthNames: ['Janvāris', 'Februāris', 'Marts', 'Aprīlis', 'Maijs', 'Jūnijs', 'Jūlijs', 'Augusts', 'Septembris', 'Oktobris', 'Novembris', 'Decembris' ],
+    monthNamesShort: ['Jan', 'Feb', 'Mar', 'Apr', 'Mai', 'Jūn', 'Jūl', 'Aug', 'Sep', 'Okt', 'Nov', 'Dec' ],
+    dayNames: ['Svētdiena', 'Pirmdiena', 'Otrdiena', 'Trešdiena', 'Ceturtdiena', 'Piektdiena', 'Sestdiena'],
+    dayNamesShort: ['Svē', 'Pirm', 'Otr', 'Tre', 'Cet', 'Pie', 'Ses'],
+    dayNamesMin: ['Sv', 'P', 'O', 'T ', 'C', 'P ', 'S'],
+    weekHeader: 'Nedēļa',
+    firstDay: 1,
+    isRTL: false,
+    showMonthAfterYear: false,
+    yearSuffix:'',
+    timeOnlyTitle: 'Tikai Laiks',
+    timeText: 'Laiks',
+    hourText: 'Stunda',
+    minuteText: 'Minūte',
+    secondText: 'Sekunde',
+    currentText: 'Šodiena',
+    ampm: false,
+    month: 'Mēnesis',
+    week: 'nedēļa',
+    day: 'Diena',
+    allDayText: 'Visa Diena'
+};
+```
+
 ### Polish
 
 ```js
@@ -721,4 +751,3 @@ PrimeFaces.locales['vi'] = {
     allDayText: 'Cả ngày'
 };
 ```
-
