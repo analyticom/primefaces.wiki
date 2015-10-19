@@ -1,5 +1,8 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
+## 5.2 to 5.3
+Fully backward compatible.
+
 ## 5.1 to 5.2
 Fully backward compatible.
 
